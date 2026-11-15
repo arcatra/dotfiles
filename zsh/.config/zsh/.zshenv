@@ -1,6 +1,5 @@
 # ~/.config/zsh/.zshenv
 
-
 export TERM="xterm-256color"
 
 # ---------- XDG base directories ----------

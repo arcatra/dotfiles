@@ -1,4 +1,4 @@
-version=12
+version=15
 
 [footer_pane]
 
@@ -172,11 +172,6 @@ height=window_minus:2
 col=0
 
 pane
-component=landscape_cover
-dirty=song
-width=from_height
-
-pane
 layout=track_landscape_pane
 width=auto
 offsetX=1
@@ -273,6 +268,7 @@ col=0
 
 pane
 component=help
+dirty=help
 width=auto
 offsetX=2
 
@@ -289,6 +285,7 @@ width=indent_wide
 
 pane
 layout=help_pane
+dirty=help
 width=auto
 
 row

@@ -8,6 +8,7 @@ auto-format = true
 
 [[language]]
 name = "c"
+file-types = ["c", "h", "cpp"]
 indent = { tab-width = 2, unit = "  " }
 
 [[language]]
