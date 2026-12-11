@@ -1,10 +1,18 @@
-[language-server.gopls.config]
-gofumpt = true
+[[language]]
+name = "go"
+auto-format = true
+language-servers = ["gopls"]
+formatter = { command = "goimports" }
 
 [[language]]
 name = "toml"
 formatter = { command = "taplo", args = ["format", "-"] }
 auto-format = true
+
+[[language]]
+name = "markdown"
+file-types = ["md", "MD"]
+soft-wrap.enable = true
 
 [[language]]
 name = "c"

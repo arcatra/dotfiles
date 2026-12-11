@@ -63,6 +63,9 @@ if [[ -f "$ZDOTDIR/aliases.zsh" ]]; then
 
 fi
 
+# linking .zshenv file, for refreshing for everytime we source this file (.zshrc)
+source "$ZDOTDIR/.zshenv"
+
 # Source plugins
 source "$ZDOTDIR/plugins.zsh"
 
